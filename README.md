@@ -21,13 +21,51 @@ A Chrome extension that replaces your new tab page with your life in weeks: ever
 
 Hover any box to see its age, week, and date.
 
-## Install (from source)
+## Install without the Chrome Web Store
 
-1. Clone or download this repository.
-2. Open `chrome://extensions` (or `brave://extensions` in Brave).
-3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and select the project folder.
-5. Open a new tab. If the browser asks whether to keep the new tab page, choose **Keep it**.
+You can load the extension straight from this repository, no store needed. It works in Chrome and in other Chromium browsers such as Brave and Edge.
+
+### 1. Get the files
+
+Pick one:
+
+- **Download ZIP (no git needed):** at the top of this page click **Code → Download ZIP**, then unzip it. You'll get a folder named `life-in-weeks-chrome-extension-main`.
+- **Clone with git:**
+
+  ```bash
+  git clone https://github.com/ianlabicani/life-in-weeks-chrome-extension.git
+  ```
+
+Move the folder somewhere permanent (for example your Documents folder) **before** loading it. The browser runs the extension from that folder, so if you delete or move it later, the extension stops working.
+
+### 2. Load it into the browser
+
+1. Open the extensions page:
+   - Chrome: `chrome://extensions`
+   - Brave: `brave://extensions`
+   - Edge: `edge://extensions`
+2. Turn on **Developer mode** (a toggle in the top-right corner; in Edge it's in the left sidebar).
+3. Click **Load unpacked**.
+4. Select the folder that contains `manifest.json` (the one from step 1, not a folder above or inside it).
+5. Open a new tab. If the browser asks whether to keep the extension's new tab page, choose **Keep it**.
+6. Click the ⚙ button in the bottom-right corner and enter your birth date.
+
+### What to expect
+
+- The extension stays installed after you restart the browser.
+- Because it wasn't installed from the store, Chrome may occasionally show a notice about developer-mode extensions. That's normal for anything loaded this way.
+- Chrome and Brave show a small bar at the bottom of the new tab naming the extension that changed it. The extension can't remove it. In Chrome you can right-click the bar and choose **Hide footer on New Tab page**.
+
+### Update to a newer version
+
+1. Get the new files: run `git pull` in the folder, or download the ZIP again and replace the old folder's contents (same location).
+2. Go back to the extensions page and click the **reload** icon (↻) on the Life in Weeks card.
+
+Your settings are kept as long as the folder stays in the same location. The browser identifies an unpacked extension by its folder path, so loading a copy from a different folder counts as a new extension with fresh settings.
+
+### Uninstall
+
+On the extensions page, click **Remove** on the Life in Weeks card. Then you can delete the folder.
 
 ## Customize
 
