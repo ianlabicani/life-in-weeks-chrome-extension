@@ -97,11 +97,12 @@ html, body {
   background: var(--current);
 }
 
-/* Four stats in one row */
+/* Three stats in one row (weeks left is already in the headline) */
 #stats {
-  margin: clamp(8px, 1.6vh, 16px) 0 0;
+  max-width: 660px;
+  margin: clamp(8px, 1.6vh, 16px) auto 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 #stats > div { padding: 0 12px; }
 #stats > div + div { border-left: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
@@ -232,11 +233,7 @@ body.no-labels .dlabel { display: none; }
 }
 .c.l, .sw.l { background: var(--spent); }
 
-/* Narrow windows: stats wrap to two per row, quote hides to save height. */
-@media (max-width: 700px) {
-  #stats { grid-template-columns: repeat(2, 1fr); row-gap: 8px; }
-  #stats > div:nth-child(3) { border-left: none; }
-}
+/* Short windows: the quote hides to save height. */
 @media (max-height: 520px) {
   #quote-box { display: none; }
 }

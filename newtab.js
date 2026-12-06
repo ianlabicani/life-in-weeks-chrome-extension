@@ -231,7 +231,6 @@ function render() {
   stats.replaceChildren(
     ...[
       ["Weeks lived", lived.toLocaleString()],
-      ["Weeks left", left.toLocaleString()],
       ["Age", String(cy)],
       ["Summers left", Math.max(0, years - cy - 1).toLocaleString()],
     ].map(([label, value]) => {

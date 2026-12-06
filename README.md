@@ -11,7 +11,7 @@ A Chrome extension that replaces your new tab page with your life in weeks: ever
 ## What you see
 
 - **The reminder:** "You have 2,952 weeks left." with a progress bar of how much of your life has passed.
-- **Four numbers:** weeks lived, weeks left, age, and summers left.
+- **Three numbers:** weeks lived, age, and summers left.
 - **A quote of the day:** 365 memento mori quotes, one per day of the year, cycling every year.
 - **The grid:** one box per week of an 80-year life (adjustable), split into decades — Childhood, Youth, Prime, Building, Midlife, Maturity, Wisdom, Elder. Weeks fill left to right, top to bottom.
   - **Done** weeks are grey.
