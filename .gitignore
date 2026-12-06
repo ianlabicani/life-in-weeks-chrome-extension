@@ -1,0 +1,6 @@
+# Built store package (rebuild with the zip command in README.md)
+dist/
+
+# OS / tooling
+.DS_Store
+.claude/
