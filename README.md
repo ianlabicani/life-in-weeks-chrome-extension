@@ -2,6 +2,12 @@
 
 A Chrome extension that replaces your new tab page with your life in weeks: every week you've lived, every week you probably have left, and a quote to make the point land. *Memento mori* — remember that you will die, so you remember to live.
 
+| Dark | Light |
+| --- | --- |
+| ![Life in Weeks new tab in dark mode](screenshots/dark.png) | ![Life in Weeks new tab in light mode](screenshots/light.png) |
+
+*Shown for the default birth date (1 Jan 1995) and an 80-year lifespan. Light or dark follows your device.*
+
 ## What you see
 
 - **The reminder:** "You have 2,952 weeks left." with a progress bar of how much of your life has passed.
